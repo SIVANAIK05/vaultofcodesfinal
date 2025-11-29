@@ -1,0 +1,60 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Naiks Central Book Store | Cart</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+    <div class="brand">
+        <div class="logo-mark">N</div>
+        <div class="brand-text">
+            <span class="brand-name">Naiks Central</span>
+            <span class="brand-sub">Book Store</span>
+        </div>
+    </div>
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#catalog">Books</a>
+        <a href="cart.html" class="active">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+</header>
+
+<main>
+    <section class="cart">
+        <div class="cart-header-row">
+            <h2>Your Cart</h2>
+            <span class="cart-small" id="cart-items-count"></span>
+        </div>
+
+        <div id="cart-items" class="cart-items">
+            <!-- JS injects cart items -->
+        </div>
+
+        <div class="cart-summary">
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span>₹<span id="cart-subtotal">0</span></span>
+            </div>
+            <div class="summary-row">
+                <span>Estimated Tax (5%)</span>
+                <span>₹<span id="cart-tax">0</span></span>
+            </div>
+            <div class="summary-row total-row">
+                <span>Grand Total</span>
+                <span>₹<span id="cart-total">0</span></span>
+            </div>
+            <button class="btn btn-primary" id="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© <span id="year"></span> Naiks Central Book Store · Final Web Development Project</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Naiks Central Book Store | Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+    <div class="brand">
+        <div class="logo-mark">N</div>
+        <div class="brand-text">
+            <span class="brand-name">Naiks Central</span>
+            <span class="brand-sub">Book Store</span>
+        </div>
+    </div>
+    <nav class="main-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="#catalog">Books</a>
+        <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+</header>
+
+<main>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>All the books you need, in one central place.</h1>
+            <p>
+                From classics to competitive exams, Naiks Central Book Store curates
+                titles for students, readers, and lifelong learners.
+            </p>
+            <a href="#catalog" class="btn btn-primary">Browse Collection</a>
+        </div>
+        <div class="hero-side">
+            <div class="hero-stat">
+                <span class="stat-number">1K+</span>
+                <span class="stat-label">Titles</span>
+            </div>
+            <div class="hero-stat">
+                <span class="stat-number">4.7★</span>
+                <span class="stat-label">Avg Rating</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="catalog" class="catalog">
+        <div class="catalog-header">
+            <h2>Featured Books</h2>
+            <p class="catalog-sub">Search, filter and find the right book faster.</p>
+        </div>
+
+        <div class="toolbar">
+            <div class="search-group">
+                <label for="search-input">Search</label>
+                <input type="text" id="search-input" placeholder="Search by title or author...">
+            </div>
+
+            <div class="filter-group">
+                <div>
+                    <label for="genre-filter">Category</label>
+                    <select id="genre-filter">
+                        <option value="all">All</option>
+                        <option value="fiction">Fiction</option>
+                        <option value="classic">Classic</option>
+                        <option value="self-help">Self-Help</option>
+                        <option value="technology">Technology</option>
+                        <option value="exam-prep">Exam Prep</option>
+                        <option value="business">Business</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="sort-select">Sort by</label>
+                    <select id="sort-select">
+                        <option value="default">Default</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                        <option value="rating-desc">Rating: High to Low</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div id="book-grid" class="book-grid">
+            <!-- JS injects book cards here -->
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© <span id="year"></span> Naiks Central Book Store · Final Web Development Project</p>
+</footer>
+</body>
+</html>
